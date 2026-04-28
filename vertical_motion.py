@@ -133,7 +133,7 @@ def main():
         time_input = input().strip()
 
         if time_input.lower() == 'auto':
-            num_steps = int(input("请输入计算步数 (默认为 10): ") or 10
+            num_steps = int(input("请输入计算步数 (默认为 10): ") or 10)
             time_steps = [total_time * i / num_steps for i in range(num_steps + 1)]
         else:
             time_steps = [float(t) for t in time_input.split()]
